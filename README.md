@@ -6,6 +6,10 @@ This repository contains the Python implementation of DaCOA and scripts for nume
 
 - Betshrine Rachel Jibinsingh
 
+## Contributor
+
+- Promince PM
+
 ## Repository files
 
 | File | Purpose |
