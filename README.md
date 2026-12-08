@@ -1,4 +1,4 @@
-# Danionella cerebrum Optimization Algorithm (DaCOA)
+# Danionella Cerebrum Optimization Algorithm (DaCOA)
 
 This repository contains the Python implementation of DaCOA and scripts for numerical benchmarking, statistical analysis, and the pressure-vessel design experiment.
 
