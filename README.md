@@ -56,6 +56,8 @@ Run the following commands from the repository root after installing the depende
 
 The settings above use 30 runs, a population of 30, and a maximum of 15,000 objective evaluations per run. The evaluation budget includes initialization. In the classical suite, `--dimension 30` applies to scalable functions. Fixed-dimensional functions retain their defined dimensions.
 
+Copyright (c) 2026 Betshrine Rachel Jibinsingh and Promince PM
+
 ## Run the pressure-vessel experiment
 
 ```bash
