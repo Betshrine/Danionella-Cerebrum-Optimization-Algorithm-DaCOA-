@@ -2,14 +2,9 @@
 
 This repository contains the Python implementation of DaCOA and scripts for numerical benchmarking, statistical analysis, and the pressure-vessel design experiment.
 
-## Maintainer
-
-- Dr. Betshrine Rachel Jibinsingh
-
-## Contributors
-
-- Promince PM
-- Dr. Leema Nelson
+- Dr. Betshrine Rachel Jibinsingh (Maintainer and contributor)
+- Promince PM (Contributor)
+- Dr. Leema Nelson (Contributor)
 
 ## Repository files
 
