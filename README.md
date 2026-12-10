@@ -4,11 +4,12 @@ This repository contains the Python implementation of DaCOA and scripts for nume
 
 ## Maintainer
 
-- Betshrine Rachel Jibinsingh
+- Dr. Betshrine Rachel Jibinsingh
 
-## Contributor
+## Contributors
 
 - Promince PM
+- Dr. Leema Nelson
 
 ## Repository files
 
